@@ -1,0 +1,48 @@
+/* Theme: Christmas */
+/* Colors only - the layout is the original inach/LynxChan CSS. Snow, candy-cane bar and Padoru are decorations. */
+body { color: #F3EFE6; background: #0E2418 url('/.static/xmas-bg.jpg') repeat fixed; background-size: 490px 490px; }
+nav { background-color: #5C0B10; border-bottom-color: #E8C15A; }
+nav a, nav .coloredIcon { color: #FFD36E; }
+.topBoards a, #divLatestImages img, #divLatestPosts .latestPostCell, .innerPost, .sideCatalogCell, .catalogCell { background: #1C3A2A; border-color: #C0392B; }
+.floatingMenu, #quick-reply table, .modalDecorationPanel { background: #1C3A2A; }
+.markedPost, .sideCatalogMarkedCell { background: #3B1014; border-color: #E8C15A; }
+hr { border-color: #C0392B; }
+a, .coloredIcon, .unhideButton, .embedButton, #selectedTab, #showFormsButton { color: #FFD36E; }
+a:hover, .intro a.post_no:hover, .linkSelf:hover, .linkQuote:hover { color: #FF6B6B; }
+input, select, textarea { border-color: #C0392B; background-color: #FFFAF0; color: #1B1B1B; }
+button, input[type=button], input[type=submit] { background-color: #B3161E; color: #FFFFFF; border: 1px solid #7A0E13; }
+button:hover, input[type=button]:hover, input[type=submit]:hover { background-color: #8E1117; }
+.greenText { color: #9CCC65; }
+.redText { color: #FF5C5C; }
+span.spoiler, .spoiler:hover { background: #000; color: #000; }
+span.spoiler:hover { color: #fff; }
+.linkName { color: #9FE3A5; }
+.linkName:hover { color: #FF6B6B; }
+.noEmailName, .noEmailName:hover { color: #9FE3A5; }
+.labelSubject { color: #FF8A8A; }
+.panelBacklinks a { color: #FF8A8A; }
+.boardHeader p { color: #FFD36E; }
+#postingForm th, .modalTableBody th { background: #A3161E; color: #FFFFFF; }
+
+/* candy-cane stripe under the top bar */
+nav::after { content: ""; position: absolute; left: 0; right: 0; bottom: -5px; height: 4px; pointer-events: none;
+  background: repeating-linear-gradient(45deg, #C0392B 0 8px, #FFFFFF 8px 16px); }
+
+/* falling snow (decoration only, never blocks clicks) */
+body::before { content: ""; position: fixed; inset: 0; pointer-events: none; z-index: 40;
+  background-image:
+    radial-gradient(2px 2px at 20px 30px, #fff 50%, transparent 51%),
+    radial-gradient(2px 2px at 140px 80px, rgba(255,255,255,.9) 50%, transparent 51%),
+    radial-gradient(3px 3px at 260px 160px, rgba(255,255,255,.8) 50%, transparent 51%),
+    radial-gradient(2px 2px at 80px 220px, rgba(255,255,255,.9) 50%, transparent 51%),
+    radial-gradient(3px 3px at 330px 40px, rgba(255,255,255,.7) 50%, transparent 51%),
+    radial-gradient(2px 2px at 200px 260px, #fff 50%, transparent 51%);
+  background-size: 360px 300px;
+  animation: xmasSnow 14s linear infinite; opacity: .75; }
+@keyframes xmasSnow { from { background-position: 0 0; } to { background-position: 60px 300px; } }
+@media (prefers-reduced-motion: reduce) { body::before { animation: none; } }
+
+/* Padoru in the bottom-right corner */
+body::after { content: ""; position: fixed; right: 8px; bottom: 36px; width: 150px; height: 150px; pointer-events: none; z-index: 41;
+  background: url('/.static/padoru.gif') no-repeat right bottom / contain; }
+@media (max-width: 600px) { body::after { width: 90px; height: 90px; } }

@@ -1,0 +1,24 @@
+# secrets: never commit these
+.env
+*.env.local
+
+# user content and runtime data (stays on the server)
+storage/*
+!storage/themes/
+storage/themes/*
+!storage/themes/inach.css
+!storage/themes/yotsuba.css
+!storage/themes/yotsuba-b.css
+!storage/themes/tomorrow.css
+!storage/themes/christmas.css
+!storage/.gitkeep
+
+# big or personal media in the static folder
+frontend/static/padoru.gif
+
+# backups and editor files
+*.bak
+*.orig
+*.lynxchan.png
+.DS_Store
+*.swp

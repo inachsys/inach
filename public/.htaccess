@@ -1,0 +1,6 @@
+RewriteEngine On
+
+# Route all requests (including /.static/*, /.media/*, /.api/*, *.js, *.html, *.json, *.rss)
+# through the single front controller public/index.php.
+RewriteCond %{REQUEST_URI} !^/index\.php$
+RewriteRule ^ index.php [QSA,L]

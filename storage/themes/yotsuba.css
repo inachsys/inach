@@ -1,0 +1,23 @@
+/* Theme: Yotsuba */
+/* Colors only - the layout is the original inach/LynxChan CSS. Copy this file to make your own. */
+body { color: #800000; background: #FFFFEE none; }
+nav { background-color: #F0E0D6; border-bottom-color: #D9BFB7; }
+.topBoards a, #divLatestImages img, #divLatestPosts .latestPostCell, .innerPost, .sideCatalogCell, .catalogCell { background: #F0E0D6; border-color: #D9BFB7; }
+.floatingMenu, #quick-reply table, .modalDecorationPanel { background: #F0E0D6; }
+.markedPost, .sideCatalogMarkedCell { background: #F0C0B0; border-color: #D9BFB7; }
+hr { border-color: #D9BFB7; }
+a, .coloredIcon, .unhideButton, .embedButton, #selectedTab, #showFormsButton { color: #0000EE; }
+a:hover, .intro a.post_no:hover, .linkSelf:hover, .linkQuote:hover { color: #ff0000; }
+input, select, textarea { border-color: #AAA; background-color: #fff; color: #000; }
+button, input[type=button], input[type=submit] { background-color: #efefef; color: #000; border-color: #AAA; }
+.greenText { color: #789922; }
+.redText { color: #AF0A0F; }
+span.spoiler, .spoiler:hover { background: #000; color: #000; }
+span.spoiler:hover { color: #fff; }
+.linkName { color: #117743; }
+.linkName:hover { color: #ff0000; }
+.noEmailName, .noEmailName:hover { color: #117743; }
+.labelSubject { color: #CC1105; }
+.panelBacklinks a { color: #DD0000; }
+.boardHeader p { color: #800000; }
+#postingForm th, .modalTableBody th { background: #EA8; color: #800000; }

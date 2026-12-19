@@ -1,0 +1,23 @@
+/* Theme: Tomorrow */
+/* Colors only - the layout is the original inach/LynxChan CSS. Copy this file to make your own. */
+body { color: #C5C8C6; background: #1D1F21 none; }
+nav { background-color: #282A2E; border-bottom-color: #111; }
+.topBoards a, #divLatestImages img, #divLatestPosts .latestPostCell, .innerPost, .sideCatalogCell, .catalogCell { background: #282A2E; border-color: #111; }
+.floatingMenu, #quick-reply table, .modalDecorationPanel { background: #282A2E; }
+.markedPost, .sideCatalogMarkedCell { background: #1D1D21; border-color: #111; }
+hr { border-color: #282A2E; }
+a, .coloredIcon, .unhideButton, .embedButton, #selectedTab, #showFormsButton { color: #81A2BE; }
+a:hover, .intro a.post_no:hover, .linkSelf:hover, .linkQuote:hover { color: #5F89AC; }
+input, select, textarea { border-color: #373B41; background-color: #282A2E; color: #C5C8C6; }
+button, input[type=button], input[type=submit] { background-color: #373B41; color: #C5C8C6; border-color: #373B41; }
+.greenText { color: #B5BD68; }
+.redText { color: #CC6666; }
+span.spoiler, .spoiler:hover { background: #000; color: #000; }
+span.spoiler:hover { color: #fff; }
+.linkName { color: #C5C8C6; }
+.linkName:hover { color: #5F89AC; }
+.noEmailName, .noEmailName:hover { color: #C5C8C6; }
+.labelSubject { color: #B294BB; }
+.panelBacklinks a { color: #5F89AC; }
+.boardHeader p { color: #C5C8C6; }
+#postingForm th, .modalTableBody th { background: #373B41; color: #C5C8C6; }
