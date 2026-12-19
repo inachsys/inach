@@ -262,11 +262,14 @@ function extras_emotes_page(?array $user, string $message = ''): array
 
 require_once __DIR__ . '/sage.php';
 
+require_once __DIR__ . '/oekaki.php';
+
 return [
     'name' => 'extras',
     'version' => '1.0.0',
 
     'beforeRender' => static function (string $pageKey, string $html): string {
+        $html = extras_oekaki($html);
         $html = extras_sage($html);
         if (!str_contains($html, 'divMessage') || !str_contains($html, '</head>')) {
             return $html;

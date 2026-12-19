@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html>
 <head>
-<title>About</title>
+<title>About - inach</title>
 <meta charset="UTF-8" />
 <meta
   name="viewport"
@@ -22,14 +22,52 @@
     <img
       src="/.static/logo.png"
       class="logoImg"
-      alt="logo" />
+      alt="inach logo" />
   </header>
 
   <div id="settingsWrapper">
     <fieldset id="settingsFieldset">
       <legend>About</legend>
-      <p class="title">Title goes here</p>
-      <p>Text goes here.</p>
+
+      <h1>Welcome to inach</h1>
+      <p>inach is an anonymous imageboard. You don't need an account to post:
+        pick a board, write something, attach a picture if you like, and hit Post.
+        No names, no profiles, just posts.</p>
+
+      <h3>What you can do here</h3>
+      <ul>
+        <li><b>Post anonymously</b> on any board, or use a
+          <a href="/.static/pages/posting.html">tripcode</a> if you want people to know it's you.</li>
+        <li><b>Make your own board.</b> Create a free account, then make a board from your
+          <a href="/account.js">account page</a>. You become its owner and can set its rules,
+          banners, icon, custom style and volunteers.</li>
+        <li><b>Format your posts</b> with greentext, spoilers, colors, rainbow text and more.
+          See the <a href="/.static/pages/posting.html">formatting help</a>.</li>
+        <li><b>Use emotes</b> by typing <code>:name:</code>. Browse them on the
+          <a href="/addon.js?addon=extras&amp;action=emotes">emote list</a>.</li>
+        <li><b>Sage</b> a reply with the sage checkbox when you don't want to bump the thread.</li>
+        <li><b>Pick a theme</b> from the Theme menu. Your choice is saved in your browser.</li>
+      </ul>
+
+      <h3>Finding your way around</h3>
+      <ul>
+        <li><a href="/boards.js">Board list</a>: every board on the site, with how active it is.</li>
+        <li><a href="/overboard/">Overboard</a>: the latest threads from all boards in one place.</li>
+        <li><a href="/.static/pages/globalRules.html">Global rules</a>: these apply on every board.
+          Each board can add its own.</li>
+      </ul>
+
+      <h3>The software</h3>
+      <p>inach runs on its own open-source imageboard software: a PHP port of
+        <a href="https://gitgud.io/LynxChan/LynxChan" target="_blank" rel="noopener noreferrer">LynxChan</a>
+        with themes, front-page layouts, emotes and board icons added on top.
+        The source code is on GitHub at
+        <a href="https://github.com/inachsys/inach" target="_blank" rel="noopener noreferrer">github.com/inachsys/inach</a>,
+        so you can run your own copy.</p>
+
+      <h3>Contact</h3>
+      <p>Questions, bug reports or something to report to the staff? See the
+        <a href="/.static/pages/contact.html">contact page</a>.</p>
     </fieldset>
   </div>
 </body>
